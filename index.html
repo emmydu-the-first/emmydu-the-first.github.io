@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Onuh Emmanuel Abah — Backend Developer and AI Prompt Engineer.">
+  <title>Onuh Emmanuel Abah | Backend Developer & AI Prompt Engineer</title>
+  <style>
+    :root{--bg:#0b1220;--panel:#121d30;--text:#edf3fa;--muted:#a8b6c9;--accent:#43d6bd;--line:#26364d}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(1080px,90%);margin:auto}
+    header{position:sticky;top:0;background:#0b1220eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px);z-index:5}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:.3px;color:var(--text)}.navlinks{display:flex;gap:24px;flex-wrap:wrap;font-size:.93rem}
+    .hero{padding:112px 0 90px}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.08;letter-spacing:-2px;margin:18px 0}.hero p{max-width:680px;color:var(--muted);font-size:1.15rem}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}.button{display:inline-block;padding:12px 20px;border:1px solid var(--accent);border-radius:8px;font-weight:700}.primary{background:var(--accent);color:#07131a}
+    section{padding:68px 0;border-top:1px solid var(--line)}h2{font-size:2rem;margin:0 0 22px;letter-spacing:-.5px}.lead{color:var(--muted);max-width:780px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:18px}.card{background:var(--panel);border:1px solid var(--line);padding:23px;border-radius:13px}.card h3{margin:0 0 9px}.card p{color:var(--muted);margin:0 0 12px}
+    .tags{display:flex;flex-wrap:wrap;gap:10px}.tag{padding:7px 12px;border:1px solid var(--line);background:var(--panel);border-radius:7px;color:#d7e2ef;font-size:.92rem}
+    .contactbox{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:25px}.contactbox p{margin:8px 0;color:var(--muted)}
+    footer{padding:28px 0;color:var(--muted);font-size:.9rem}
+    @media(max-width:600px){nav{align-items:flex-start;padding:16px 0;flex-direction:column}.navlinks{gap:14px}.hero{padding:76px 0 65px}.hero p{font-size:1.04rem}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#">EMMANUEL ABAH</a><div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></div></header>
+<main>
+  <section class="hero" style="border:0"><div class="wrap">
+    <div class="eyebrow">Backend Developer · AI Prompt Engineer</div>
+    <h1>Onuh Emmanuel<br>Abah</h1>
+    <p>I build practical digital solutions, develop backend systems, and explore how artificial intelligence can make workflows smarter and more effective.</p>
+    <div class="actions"><a class="button primary" href="#projects">Explore my work</a><a class="button" href="#contact">Get in touch</a></div>
+  </div></section>
+  <section id="about"><div class="wrap"><h2>About me</h2><p class="lead">I am a technology enthusiast and developer with hands-on training from Learn2Earn. My interests include backend development, API integration, database management, and AI-powered automation. I enjoy learning by building projects, solving technical problems, and turning ideas into useful products.</p></div></section>
+  <section id="skills"><div class="wrap"><h2>Skills & tools</h2><div class="tags">
+    <span class="tag">Python</span><span class="tag">Backend Development</span><span class="tag">API Integration</span><span class="tag">Supabase</span><span class="tag">Database Management</span><span class="tag">AI Prompt Engineering</span><span class="tag">Groq API</span><span class="tag">Workflow Automation</span><span class="tag">Git & GitHub</span><span class="tag">Netlify</span><span class="tag">FFmpeg</span><span class="tag">Debugging</span>
+  </div></div></section>
+  <section id="projects"><div class="wrap"><h2>Selected projects</h2><div class="grid">
+    <article class="card"><h3>AI Media Engine</h3><p>An AI-assisted content workflow project focused on research, content generation, scheduling, and publishing automation.</p><a href="https://github.com/emmydu-the-first/ai-media-engine" target="_blank" rel="noopener">View project on GitHub →</a></article>
+    <article class="card"><h3>Autonomous AI Agent</h3><p>A Python-based automation project exploring AI research, script generation, text-to-speech, short-form video creation, and Discord workflows.</p><a href="https://github.com/emmydu-the-first/autonomous-ai-agent" target="_blank" rel="noopener">View project on GitHub →</a></article>
+  </div></div></section>
+  <section id="contact"><div class="wrap"><h2>Let's connect</h2><div class="contactbox">
+    <p><strong>Email:</strong> <a href="mailto:onuhemmydu@gmail.com">onuhemmydu@gmail.com</a></p>
+    <p><strong>Phone:</strong> <a href="tel:+2348146584334">+234 814 658 4334</a></p>
+    <p><strong>GitHub:</strong> <a href="https://github.com/emmydu-the-first" target="_blank" rel="noopener">github.com/emmydu-the-first</a></p>
+  </div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Onuh Emmanuel Abah. Built with purpose.</div></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body></html>
